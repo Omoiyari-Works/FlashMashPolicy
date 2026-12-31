@@ -6,13 +6,15 @@
 
 ## 1. Consent
 
-We collect usage data only **after you explicitly agree** to data collection at the time of your first app launch. You may decline at any time, and no data will be collected.
+We collect usage data (Sections 2.1 to 2.4) only **after you explicitly agree** to data collection at the time of your first app launch. You may decline at any time, and no such data will be collected.
+
+The App also shows ads provided by Google AdMob. Information used for ads (Section 2.5) is handled separately from this consent, as described below.
 
 ---
 
 ## 2. Information We Collect
 
-We collect the following information **only when you have given consent**:
+We collect the following information (Sections 2.1 to 2.4) **only when you have given consent**:
 
 ### 2.1 Usage Analytics (Firebase Analytics)
 
@@ -45,6 +47,19 @@ After several app launches, the App may ask for your feedback. If you respond, y
 
 When the App crashes, diagnostic information including device state, stack trace, and error details are collected to help us fix bugs.
 
+### 2.5 Advertising (Google AdMob)
+
+The App shows ads provided by Google AdMob, including a banner ad on the main screen and an optional rewarded ad that you can choose to watch. To show ads, measure them, and prevent fraud, the Google Mobile Ads SDK collects information from your device, which may include:
+
+- Your device's advertising ID and other device identifiers
+- Your IP address and approximate location derived from it
+- Device and app information (such as device model, operating system version, and app version)
+- Interactions with ads (such as ad views and taps)
+
+This information is collected and processed by Google, not stored by us. Depending on your region and choices, the ads you see may be personalized based on this information. For details, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+
+In the European Economic Area, the United Kingdom, and other regions where consent is required, the App asks for your consent for ads using Google's consent form before personalized ads are shown.
+
 ---
 
 ## 3. How We Identify You
@@ -61,7 +76,7 @@ We use collected information solely to:
 - Understand which features are used and how
 - Prioritize future development
 
-We do **not** use your information for advertising or sell it to third parties.
+We do **not** sell your information to third parties. The usage data described in Sections 2.1 to 2.4 is not used for advertising, including ad personalization.
 
 ---
 
@@ -75,6 +90,8 @@ The App uses the following third-party services, each governed by their own priv
 | Firebase Crashlytics | Crash reporting | Google LLC |
 | Firebase Firestore | Cloud data storage | Google LLC |
 | Firebase Authentication | Anonymous user identity | Google LLC |
+| Google AdMob | Showing and measuring ads | Google LLC |
+| Google User Messaging Platform | Asking for consent for ads | Google LLC |
 
 For more information, see [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -84,7 +101,7 @@ For more information, see [Google's Privacy Policy](https://policies.google.com/
 
 - All cloud data is stored in Firebase (Google Cloud), protected by Firestore security rules that restrict access to your anonymous user ID only.
 - No other user can read your data.
-- Data collection is **disabled by default** and enabled only after you consent.
+- Collection of the usage data described in Sections 2.1 to 2.4 is **disabled by default** and enabled only after you consent.
 
 ---
 
@@ -93,6 +110,11 @@ For more information, see [Google's Privacy Policy](https://policies.google.com/
 You can withdraw consent at any time from within the App's settings. Once withdrawn, no further data will be collected, and existing data will no longer be updated.
 
 If you wish to request deletion of your stored data, please contact us at the email address below.
+
+For ads:
+
+- If you are in a region where consent for ads is required, you can review or change your choice at any time from **Settings > Privacy options** in the App.
+- On Android, you can reset or delete your advertising ID, or opt out of ads personalization, in your device's settings (for example, **Settings > Privacy > Ads**; the exact location depends on your device).
 
 ---
 
@@ -117,4 +139,4 @@ Email: omoiyari-works@gmail.com
 
 ---
 
-*Effective date: 2026-05-07*
+*Effective date: 2026-12-31*
